@@ -1,0 +1,12 @@
+{
+  "SlaterRemote": {
+    "ip": "99.999.99.999",
+    "username": "xxx",
+    "password": "xxxx"
+  },
+  "SlaterLocal": {
+    "ip": "192.999.99.99",
+    "username": "xxx",
+    "password": "xxxx"
+  }
+}
